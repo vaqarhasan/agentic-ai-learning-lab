@@ -14,6 +14,11 @@ Each module contains runnable Jupyter notebooks, code experiments, and screensho
 | [02 - Using Streamlit](./02-using_streamlit/) | AAA | ⏳ Planned | BBB |
 | [03 - LangChain Basics](./03-langchain_basics/) | AAA | ⏳ Planned | BBB |
 | [04 - Using LangChain Dynamic Calls](./04-using_langchain_dynamic_calls/) | AAA | ⏳ Planned | BBB |
+| [05 - Using Embeddings](./05-using_embeddings/) | AAA | ⏳ Planned | BBB |
+| [06 - Using Similarity Search](./06-using_similarity_search/) | AAA | ⏳ Planned | BBB |
+| [07 - Using Document Loader](./07-using_document_oader/) | AAA | ⏳ Planned | BBB |
+
+
 | 02 - Prompt Engineering | Structured Prompts & Templates | ⏳ Planned | System prompts, few-shot, output parsing |
 | 03 - LangChain Fundamentals | Chains, Models & Prompt Templates | ⏳ Planned | LCEL, Runnables, Memory |
 | 04 - RAG Pipelines | Retrieval-Augmented Generation | ⏳ Planned | Embeddings, Vector DBs, Chunking, Retrievers |
