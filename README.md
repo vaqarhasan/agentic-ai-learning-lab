@@ -11,6 +11,7 @@ Each module contains runnable Jupyter notebooks, code experiments, and screensho
 | Module | Topic | Status | Key Concepts |
 | :--- | :--- | :---: | :--- |
 | [01 - OpenAI API Basics](./01-openai-api-basics/) | OpenAI SDK & `.env` Security | ✅ Done | `OpenAI()`, `responses.create`, `python-dotenv` |
+| [02 - Using Streamlit](./02-using_streamlit/) | AAA | ⏳ Planned | BBB |
 | 02 - Prompt Engineering | Structured Prompts & Templates | ⏳ Planned | System prompts, few-shot, output parsing |
 | 03 - LangChain Fundamentals | Chains, Models & Prompt Templates | ⏳ Planned | LCEL, Runnables, Memory |
 | 04 - RAG Pipelines | Retrieval-Augmented Generation | ⏳ Planned | Embeddings, Vector DBs, Chunking, Retrievers |
