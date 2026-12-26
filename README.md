@@ -34,11 +34,60 @@ agentic-ai-learning-lab/
 │   ├── images/
 │   │   └── jupyter_screenshot.png
 │   └── README.md
-├── 02-prompt-engineering/         # (Coming soon)
-├── 03-langchain-fundamentals/     # (Coming soon)
-├── 04-rag-pipelines/              # (Coming soon)
-├── 05-langgraph-workflows/        # (Coming soon)
-├── 06-mcp-integration/            # (Coming soon)
-├── 07-agentic-projects/           # (Coming soon)
+├── 02-using_streamlit/
+│   ├── using_streamlit.ipynb   # Sample Description
+│   ├── images/
+│   │   └── jupyter_screenshot.png
+│   └── README.md
+├── 03-langchain_basics/
+│   ├── langchain_basics.ipynb   # Sample Description
+│   ├── images/
+│   │   └── jupyter_screenshot.png
+│   └── README.md
+├── 04-using_langchain_dynamic_calls/
+│   ├── using_langchain_dynamic_calls.ipynb   # Sample Description
+│   ├── images/
+│   │   └── jupyter_screenshot.png
+│   └── README.md
+├── 05-using_embeddings/
+│   ├── using_embeddings.ipynb   # Sample Description
+│   ├── images/
+│   │   └── jupyter_screenshot.png
+│   └── README.md
+├── 06-using_similarity_search/
+│   ├── using_similarity_search.ipynb   # Sample Description
+│   ├── images/
+│   │   └── jupyter_screenshot.png
+│   └── README.md
+├── 07-using_document_loader/
+│   ├── using_document_loader.ipynb   # Sample Description
+│   ├── images/
+│   │   └── jupyter_screenshot.png
+│   └── README.md
+├── 08-using_text_splitters/
+│   ├── using_text_splitters.ipynb   # Sample Description
+│   ├── images/
+│   │   └── jupyter_screenshot.png
+│   └── README.md
+├── 09-using_rag/
+│   ├── using_rag.ipynb   # Sample Description
+│   ├── images/
+│   │   └── jupyter_screenshot.png
+│   └── README.md
+├── 10-using_mcp/
+│   ├── using_mcp.ipynb   # Sample Description
+│   ├── images/
+│   │   └── jupyter_screenshot.png
+│   └── README.md
+├── 11-using_guardrails/
+│   ├── using_guardrails.ipynb   # Sample Description
+│   ├── images/
+│   │   └── jupyter_screenshot.png
+│   └── README.md
+├── 12-using_lang_graph/
+│   ├── 12-using_lang_graph.ipynb   # Sample Description
+│   ├── images/
+│   │   └── jupyter_screenshot.png
+│   └── README.md
 ├── .gitignore
 └── README.md
