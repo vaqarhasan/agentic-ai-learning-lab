@@ -64,6 +64,7 @@ Once running, your default browser will open at `http://localhost:8501`. Enter a
 ├── using_streamlit.py         # Main Streamlit application
 ├── requirements.txt           # Python dependencies
 ├── .gitignore                 # Git ignore file
+├── .env.example               # Sample .env file
 ├── README.md                  # Project documentation
 └── images/
     └── jupyter_screenshot.png # App preview screenshot
