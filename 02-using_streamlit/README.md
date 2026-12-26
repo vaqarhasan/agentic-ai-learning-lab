@@ -1,6 +1,3 @@
-<<<<<<< HEAD
-# 02 - Using Streamlit 🦄
-=======
 # 02 - Using Streamlit 🐍
 # Vaqar's LLMs Generator - Chat Without Agents
 
@@ -55,7 +52,6 @@ A simple, lightweight Streamlit web application for interacting directly with Op
    ```bash
    streamlit run using_streamlit.py
    ```
-   *(Replace `app.py` with the actual name of your Python script if different.)*
 
 ## Usage
 
