@@ -16,15 +16,12 @@ Each module contains runnable Jupyter notebooks, code experiments, and screensho
 | [04 - Using LangChain Dynamic Calls](./04-using_langchain_dynamic_calls/) | AAA | ⏳ Planned | BBB |
 | [05 - Using Embeddings](./05-using_embeddings/) | AAA | ⏳ Planned | BBB |
 | [06 - Using Similarity Search](./06-using_similarity_search/) | AAA | ⏳ Planned | BBB |
-| [07 - Using Document Loader](./07-using_document_oader/) | AAA | ⏳ Planned | BBB |
-
-
-| 02 - Prompt Engineering | Structured Prompts & Templates | ⏳ Planned | System prompts, few-shot, output parsing |
-| 03 - LangChain Fundamentals | Chains, Models & Prompt Templates | ⏳ Planned | LCEL, Runnables, Memory |
-| 04 - RAG Pipelines | Retrieval-Augmented Generation | ⏳ Planned | Embeddings, Vector DBs, Chunking, Retrievers |
-| 05 - LangGraph Workflows | Stateful Multi-Agent Graphs | ⏳ Planned | Nodes, Edges, State, Cycles, Checkpointers |
-| 06 - Model Context Protocol (MCP) | Tool & Resource Integration | ⏳ Planned | MCP Servers, Clients, Tools, Resources |
-| 07 - Agentic AI Projects | End-to-End Autonomous Agents | ⏳ Planned | Planning, Tool Use, Multi-Agent Collaboration |
+| [07 - Using Document Loader](./07-using_document_loader/) | AAA | ⏳ Planned | BBB |
+| [08 - Using Text Splitters](./08-using_text_splitters/) | AAA | ⏳ Planned | BBB |
+| [09 - Using RAG](./09-using_rag/) | AAA | ⏳ Planned | BBB |
+| [10 - Using MCP](./10-using_mcp/) | AAA | ⏳ Planned | BBB |
+| [11 - Using GuardRails](./11-using_guardrails/) | AAA | ⏳ Planned | BBB |
+| [12 - Using LangGraph](./12-using_lang_graph/) | AAA | ⏳ Planned | BBB |
 
 ---
 
