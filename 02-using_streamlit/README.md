@@ -23,7 +23,7 @@ A simple, lightweight Streamlit web application for interacting directly with Op
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/your-username/agentic-ai-learning-lab.git
+   git clone https://github.com/vaqarhasan/agentic-ai-learning-lab.git
    cd agentic-ai-learning-lab/02-using_streamlit
    ```
 
@@ -67,4 +67,3 @@ Once running, your default browser will open at `http://localhost:8501`. Enter a
 ├── README.md                  # Project documentation
 └── images/
     └── jupyter_screenshot.png # App preview screenshot
->>>>>>> 3749066a53ad04dc722c3eb91d9ccd83f41103e5
