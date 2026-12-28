@@ -24,7 +24,7 @@ A simple, lightweight Streamlit web application for interacting directly with Op
 1. **Clone the repository:**
    ```bash
    git clone https://github.com/vaqarhasan/agentic-ai-learning-lab.git
-   cd 20-using_streamlit
+   cd 020-using_streamlit
    ```
 
 2. **Create and activate a virtual environment (recommended):**
@@ -69,7 +69,7 @@ Once running, your default browser will open at `http://localhost:8501`. Enter a
 ## Project Structure
 
 ```text
-20-using_streamlit/
+020-using_streamlit/
 ├── using_streamlit.py         # Main Streamlit application
 ├── requirements.txt           # Python dependencies
 ├── .gitignore                 # Git ignore file

@@ -10,8 +10,8 @@ Each module contains runnable Jupyter notebooks, code experiments, and screensho
 
 | Module | Topic | Status | Key Concepts |
 | :--- | :--- | :---: | :--- |
-| [10 - OpenAI API Basics](./10-openai-api-basics/) | OpenAI SDK & `.env` Security | ✅ Done | `OpenAI()`, `responses.create`, `python-dotenv` |
-| [20 - Using Streamlit](./20-using_streamlit/) | AAA | ⏳ Planned | BBB |
-| [30 - Using LangChain LLM Chat ](./30-streamlit-langchain-llm-chat/) | AAA | ⏳ Planned | BBB |
+| [10 - OpenAI API Basics](./010-openai-api-basics/) | OpenAI SDK & `.env` Security | ✅ Done | `OpenAI()`, `responses.create`, `python-dotenv` |
+| [20 - Using Streamlit](./020-using_streamlit/) | AAA | ⏳ Planned | BBB |
+| [30 - Using LangChain LLM Chat ](./030-streamlit-langchain-llm-chat/) | AAA | ⏳ Planned | BBB |
 
 ---
