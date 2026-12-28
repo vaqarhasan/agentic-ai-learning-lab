@@ -68,4 +68,4 @@ cd 03-langchain_basics/
 ├── .env.example                            # Sample .env file
 ├── README.md                               # Project documentation
 └── images/
-    └── output.png # App preview screenshot  
+    └── output.png                          # App preview screenshot  
