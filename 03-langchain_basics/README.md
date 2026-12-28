@@ -25,9 +25,8 @@ A simple, lightweight Streamlit web application powered by LangChain's `create_a
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/your-username/your-repo-name.git
-   cd your-repo-name
-
+   git clone https://github.com/vaqarhasan/agentic-ai-learning-lab.git
+   cd 03-langchain_basics
 
 2. **Create and activate a virtual environment (recommended):**
    ```bash
@@ -52,7 +51,7 @@ A simple, lightweight Streamlit web application powered by LangChain's `create_a
 
 5. **Run the Streamlit application:**
    ```bash
-   streamlit run using_streamlit.py
+   streamlit run streamlit-langchain-llm-chat.py
    ```
 
 ## Usage
@@ -62,11 +61,11 @@ Once running, your default browser will open at `http://localhost:8501`. Enter a
 ## Project Structure
 
 ```text
-02-using_streamlit/
-├── using_streamlit.py         # Main Streamlit application
-├── requirements.txt           # Python dependencies
-├── .gitignore                 # Git ignore file
-├── .env.example               # Sample .env file
-├── README.md                  # Project documentation
+cd 03-langchain_basics/
+├── streamlit-langchain-llm-chat.py         # Main Streamlit application
+├── requirements.txt                        # Python dependencies
+├── .gitignore                              # Git ignore file
+├── .env.example                            # Sample .env file
+├── README.md                               # Project documentation
 └── images/
-    └── jupyter_screenshot.png # App preview screenshot  
+    └── output.png # App preview screenshot  
