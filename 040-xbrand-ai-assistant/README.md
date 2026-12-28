@@ -1,4 +1,4 @@
-# LLMs Generator - Chat Without Agents
+# XBrand AI Assistant
 
 A simple, lightweight Streamlit web application powered by LangChain's `create_agent` (used here as a direct LLM wrapper without custom tooling/agents) to generate responses from Large Language Models (LLMs).
 
@@ -13,8 +13,8 @@ A simple, lightweight Streamlit web application powered by LangChain's `create_a
 ## 📸 Screenshots
 
 ### Successful Response
-![Successful Output](images/output1.png)
 ![Successful Output](images/output2.png)
+![Successful Output](images/output1.png)
 
 ## 🛠️ Prerequisites
 
@@ -27,7 +27,7 @@ A simple, lightweight Streamlit web application powered by LangChain's `create_a
 1. **Clone the repository:**
    ```bash
    git clone https://github.com/vaqarhasan/agentic-ai-learning-lab.git
-   cd 30-langchain_basics
+   cd 040-xbrand-ai-assistants
 
 2. **Create and activate a virtual environment (recommended):**
    ```bash
@@ -52,7 +52,7 @@ A simple, lightweight Streamlit web application powered by LangChain's `create_a
 
 5. **Run the Streamlit application:**
    ```bash
-   streamlit run streamlit-langchain-llm-chat.py
+   streamlit run app.py
    ```
 
 ## Usage
@@ -69,10 +69,10 @@ Once running, your default browser will open at `http://localhost:8501`. Enter a
 
 ```text
 cd 03-langchain_basics/
-├── streamlit-langchain-llm-chat.py         # Main Streamlit application
-├── requirements.txt                        # Python dependencies
-├── .gitignore                              # Git ignore file
-├── .env.example                            # Sample .env file
-├── README.md                               # Project documentation
+├── app.py              # Main Streamlit application
+├── requirements.txt    # Python dependencies
+├── .gitignore          # Git ignore file
+├── .env.example        # Sample .env file
+├── README.md           # Project documentation
 └── images/
-    └── output.png                          # App preview screenshot  
+    └── output.png      # App preview screenshot  
