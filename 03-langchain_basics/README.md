@@ -15,9 +15,6 @@ A simple, lightweight Streamlit web application powered by LangChain's `create_a
 ### Successful Response
 ![Successful Output](images/output.png)
 
-### Common Error (Missing `.env` configuration)
-![Error Output](images/error.png)
-
 ## 🛠️ Prerequisites
 
 - Python 3.9+ 
