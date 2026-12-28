@@ -67,7 +67,7 @@ Once running, your default browser will open at `http://localhost:8501`. Enter a
 ## Project Structure
 
 ```text
-cd 03-langchain_basics/
+cd 30-langchain_basics/
 ├── streamlit-langchain-llm-chat.py         # Main Streamlit application
 ├── requirements.txt                        # Python dependencies
 ├── .gitignore                              # Git ignore file

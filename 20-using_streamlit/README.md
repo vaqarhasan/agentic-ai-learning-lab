@@ -69,7 +69,7 @@ Once running, your default browser will open at `http://localhost:8501`. Enter a
 ## Project Structure
 
 ```text
-02-using_streamlit/
+20-using_streamlit/
 ├── using_streamlit.py         # Main Streamlit application
 ├── requirements.txt           # Python dependencies
 ├── .gitignore                 # Git ignore file
