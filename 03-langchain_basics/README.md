@@ -1,2 +1,75 @@
-# 03 - LangChain Basics 🦄
+# Vaqar's LLMs Generator - Chat Without Agents
 
+A simple, lightweight Streamlit web application powered by LangChain's `create_agent` (used here as a direct LLM wrapper without custom tooling/agents) to generate responses from Large Language Models (LLMs).
+
+## 🚀 Features
+
+- **Simple & Clean UI:** Built with Streamlit for rapid interaction.
+- **Environment Driven:** Easily configure API keys and model names via a `.env` file.
+- **Flexible Model Support:** Uses LangChain's provider-prefixed model strings (e.g., `openai:gpt-4o-mini`).
+- **Error Handling:** Displays graceful error messages in the UI if the model fails or the prompt is empty.
+- **Structured Output:** Directly extracts content blocks from the response messages.
+
+## 📸 Screenshots
+
+### Successful Response
+![Successful Output](images/output.png)
+
+### Common Error (Missing `.env` configuration)
+![Error Output](images/error.png)
+
+## 🛠️ Prerequisites
+
+- Python 3.9+ 
+- An API key for your chosen LLM provider (e.g., OpenAI).
+- `pip` for installing dependencies.
+
+## 📦 Installation
+
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/your-username/your-repo-name.git
+   cd your-repo-name
+
+
+2. **Create and activate a virtual environment (recommended):**
+   ```bash
+   python -m venv venv
+   # On Windows:
+   venv\Scripts\activate
+   # On macOS/Linux:
+   source venv/bin/activate
+   ```
+
+3. **Install the required dependencies:**
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+4. **Set up your environment variables:**
+   Create a `.env` file in this folder (you can copy from `.env.example`):
+   ```env
+   OPENAI_API_KEY=your_openai_api_key_here
+   MODEL_NAME=your_model_name_here
+   ```
+
+5. **Run the Streamlit application:**
+   ```bash
+   streamlit run using_streamlit.py
+   ```
+
+## Usage
+
+Once running, your default browser will open at `http://localhost:8501`. Enter a prompt (e.g., *"Which city is the capital of Canada"*) and click **Generate** to see the LLM's response.
+
+## Project Structure
+
+```text
+02-using_streamlit/
+├── using_streamlit.py         # Main Streamlit application
+├── requirements.txt           # Python dependencies
+├── .gitignore                 # Git ignore file
+├── .env.example               # Sample .env file
+├── README.md                  # Project documentation
+└── images/
+    └── jupyter_screenshot.png # App preview screenshot  
