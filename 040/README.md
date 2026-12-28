@@ -13,7 +13,8 @@ A simple, lightweight Streamlit web application powered by LangChain's `create_a
 ## 📸 Screenshots
 
 ### Successful Response
-![Successful Output](images/output.png)
+![Successful Output](images/output1.png)
+![Successful Output](images/output2.png)
 
 ## 🛠️ Prerequisites
 
