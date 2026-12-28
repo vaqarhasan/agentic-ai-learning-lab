@@ -23,7 +23,7 @@ This module covers connecting to the OpenAI API using the official Python SDK, s
 ## 📂 Folder Contents
 
 ```text
-01-openai-api-basics/
+10-openai-api-basics/
 ├── vaqar_api_key_test.ipynb     # Main Jupyter Notebook
 ├── images/
 │   └── jupyter_screenshot.png   # Screenshot of working output

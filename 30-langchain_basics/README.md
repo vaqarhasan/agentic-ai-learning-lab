@@ -26,7 +26,7 @@ A simple, lightweight Streamlit web application powered by LangChain's `create_a
 1. **Clone the repository:**
    ```bash
    git clone https://github.com/vaqarhasan/agentic-ai-learning-lab.git
-   cd 03-langchain_basics
+   cd 30-langchain_basics
 
 2. **Create and activate a virtual environment (recommended):**
    ```bash
@@ -57,6 +57,12 @@ A simple, lightweight Streamlit web application powered by LangChain's `create_a
 ## Usage
 
 Once running, your default browser will open at `http://localhost:8501`. Enter a prompt (e.g., *"Which city is the capital of Canada"*) and click **Generate** to see the LLM's response.
+
+## 🔒 Security Note
+
+- **Never commit your `.env` file** or share your `OPENAI_API_KEY` publicly.
+- Ensure `.env` is listed in the root `.gitignore`.
+- If a key is accidentally exposed, revoke it immediately in your OpenAI dashboard.
 
 ## Project Structure
 

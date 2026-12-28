@@ -24,7 +24,7 @@ A simple, lightweight Streamlit web application for interacting directly with Op
 1. **Clone the repository:**
    ```bash
    git clone https://github.com/vaqarhasan/agentic-ai-learning-lab.git
-   cd agentic-ai-learning-lab/02-using_streamlit
+   cd 20-using_streamlit
    ```
 
 2. **Create and activate a virtual environment (recommended):**
@@ -51,11 +51,20 @@ A simple, lightweight Streamlit web application for interacting directly with Op
 5. **Run the Streamlit application:**
    ```bash
    streamlit run using_streamlit.py
+
+   
    ```
 
 ## Usage
 
 Once running, your default browser will open at `http://localhost:8501`. Enter a prompt (e.g., *"Which city is the capital of Canada"*) and click **Generate** to see the LLM's response.
+
+## 🔒 Security Note
+
+- **Never commit your `.env` file** or share your `OPENAI_API_KEY` publicly.
+- Ensure `.env` is listed in the root `.gitignore`.
+- If a key is accidentally exposed, revoke it immediately in your OpenAI dashboard.
+
 
 ## Project Structure
 
@@ -68,3 +77,4 @@ Once running, your default browser will open at `http://localhost:8501`. Enter a
 ├── README.md                  # Project documentation
 └── images/
     └── jupyter_screenshot.png # App preview screenshot
+
