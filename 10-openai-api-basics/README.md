@@ -1,4 +1,4 @@
-# 01 - OpenAI API Basics 🦄
+# OpenAI API Basics 🦄
 
 This module covers connecting to the OpenAI API using the official Python SDK, securely managing API keys with `python-dotenv`, and generating text with `client.responses.create()`.
 

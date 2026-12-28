@@ -1,4 +1,4 @@
-# Vaqar's LLMs Generator - Chat Without Agents
+# LLMs Generator - Chat Without Agents
 
 A simple, lightweight Streamlit web application powered by LangChain's `create_agent` (used here as a direct LLM wrapper without custom tooling/agents) to generate responses from Large Language Models (LLMs).
 

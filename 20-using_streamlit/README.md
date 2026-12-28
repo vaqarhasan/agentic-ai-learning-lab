@@ -1,4 +1,4 @@
-# 02 - Using Streamlit 🐍
+# Using Streamlit 🐍
 # Vaqar's LLMs Generator - Chat Without Agents
 
 A simple, lightweight Streamlit web application for interacting directly with OpenAI's LLMs without the overhead of agent frameworks.
