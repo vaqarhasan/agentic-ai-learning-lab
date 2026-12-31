@@ -64,8 +64,8 @@ A Streamlit + LangChain demo agent that calculates distances between known point
 4. View the agent's response below.
 
 Example Prompts
-"What is the distance from Point A to Point B?"	Calls calculate_distance tool → "The distance from Point A to Point B is 10 miles."
-"What is the distance between Toronto and Montreal?"	Not in context → "I don't have that information in the provided context."
+- "What is the distance from Point A to Point B?"	Calls calculate_distance tool → "The distance from Point A to Point B is 10 miles."
+- "What is the distance between Toronto and Montreal?"	Not in context → "I don't have that information in the provided context."
 
 ## 🔒 Security Note
 
