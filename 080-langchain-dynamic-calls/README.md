@@ -62,17 +62,14 @@ A simple, lightweight Streamlit web application powered by LangChain's tool-call
 
 Once running, your default browser will open at http://localhost:8501.
 
-1. Type a prompt into the Enter your prompt field — for example:
-
-xnumadd 10 and 3
-
-xnumsub 10 and 3
-
-Run xnumadd on 25 and 7
-
-2. Optionally tick Include seed few-shot messages to prepend the sample conversation and compare how the agent behaves with vs. without seeding.
-3. Click Generate.
-4. The Agent Response section shows the raw agent result.
+1. Type a prompt into the **Enter your prompt** field — for example:
+   - `xnumadd 10 and 3`
+   - `xnumsub 10 and 3`
+   - `Run xnumadd on 25 and 7`
+2. Optionally tick **Include seed few-shot messages** to prepend the sample conversation and compare how the agent behaves with vs. without seeding.
+3. Click **Generate**.
+4. The **Agent Response** section shows the raw agent result.
+5. Expand **Debug: full message trace** to inspect the complete list of messages the agent processed.
 
 ## 🔒 Security Note
 
