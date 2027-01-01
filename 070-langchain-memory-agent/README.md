@@ -4,15 +4,11 @@ A simple, lightweight Streamlit web application powered by LangChain's `create_a
 
 ## 🚀 Features
 
-## 🚀 Features
-
 - **Tool-calling agent** — Uses custom `@tool` functions (`xnumadd`, `xnumsub`, `xhello`, `xthanks`) with `create_agent`.
 - **In-memory conversation memory** — Persists multi-turn state per `thread_id` using LangGraph's `InMemorySaver`.
 - **Seed few-shot messages toggle** — Checkbox to inject seed `HumanMessage` / `AIMessage` examples into each request.
 - **Debug message trace** — Expandable view showing the full `result["messages"]` returned by the agent.
 - **Streamlit UI** — Clean input box and send button with cached agent resource (`@st.cache_resource`) to preserve memory across reruns.
-
-## 📸 Screenshots
 
 ## 📸 Screenshots
 
