@@ -1,5 +1,4 @@
 python-dotenv
-streamlit
 openai
+streamlit
 langchain
-langchain[openai]
