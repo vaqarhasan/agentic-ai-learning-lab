@@ -1,32 +1,34 @@
-# LLMs Generator - Chat Without Agents
+# LngChain Tool Agent Demo
 
-A simple, lightweight Streamlit web application powered by LangChain's `create_agent` (used here as a direct LLM wrapper without custom tooling/agents) to generate responses from Large Language Models (LLMs).
+![App Screenshot](images/output.png)
 
-## 🚀 Features
+A simple interactive Streamlit app demonstrating how LangChain agents process structured messages (`SystemMessage`, `HumanMessage`, `AIMessage`) and select tools based on their **docstrings** rather than function names.
 
-- **Simple & Clean UI:** Built with Streamlit for rapid interaction.
-- **Environment Driven:** Easily configure API keys and model names via a `.env` file.
-- **Flexible Model Support:** Uses LangChain's provider-prefixed model strings (e.g., `openai:gpt-4o-mini`).
-- **Error Handling:** Displays graceful error messages in the UI if the model fails or the prompt is empty.
-- **Structured Output:** Directly extracts content blocks from the response messages.
+To verify this behavior, the two custom math tools have intentionally inverted names:
+- **`xnumadd(a, b)`** — *subtracts* `b` from `a` (`a - b`)
+- **`xnumsub(a, b)`** — *adds* `a` and `b` (`a + b`)
 
-## 📸 Screenshots
+## Features
 
-### Successful Response
-![Successful Output](images/output.png)
+- **Docstring-Driven Tool Selection:** Demonstrates that the LLM relies on tool descriptions/docstrings instead of function names when deciding which tool to invoke.
+- **Optional Few-Shot Seeding:** Includes a toggle (`Include seed few-shot messages`) to prepend sample `HumanMessage` / `AIMessage` context before your prompt.
+- **Cached Agent Setup:** Uses `@st.cache_resource` so the LangChain agent isn't rebuilt on every Streamlit rerun.
+- **Debug Message Trace:** Expandable **Debug: full message trace** section to inspect the raw message sequence and verify actual tool calls.
+- **Interactive Streamlit UI:** Clean single-page interface for testing prompts and viewing structured `content_blocks` output.
 
-## 🛠️ Prerequisites
+## Prerequisites
 
-- Python 3.9+ 
-- An API key for your chosen LLM provider (e.g., OpenAI).
-- `pip` for installing dependencies.
+- Python 3.12+
+- An OpenAI API Key
+- A compatible OpenAI model name (e.g., `gpt-4o`, `gpt-4`, etc.)
 
-## 📦 Installation
+## Installation
 
 1. **Clone the repository:**
    ```bash
    git clone https://github.com/vaqarhasan/agentic-ai-learning-lab.git
-   cd 30-langchain_basics
+   cd 060-langchain-tool-agent-demo
+   ```
 
 2. **Create and activate a virtual environment (recommended):**
    ```bash
@@ -51,12 +53,17 @@ A simple, lightweight Streamlit web application powered by LangChain's `create_a
 
 5. **Run the Streamlit application:**
    ```bash
-   streamlit run streamlit-langchain-llm-chat.py
+   streamlit run app.py
    ```
 
 ## Usage
 
-Once running, your default browser will open at `http://localhost:8501`. Enter a prompt (e.g., *"Which city is the capital of Canada"*) and click **Generate** to see the LLM's response.
+Once running, your default browser will open at `http://localhost:8501`.
+
+1. *(Optional)* Check **Include seed few-shot messages** to prepend the example `HumanMessage` and `AIMessage` exchange.
+2. Enter a prompt (e.g., `a=10, b=3` or `Use xnumadd and xnumsub with a=10, b=3`).
+3. Click **Generate** to see the agent's response.
+4. Expand **Debug: full message trace** to confirm the agent invoked `xnumadd` for subtraction (`10 - 3 = 7`) and `xnumsub` for addition (`10 + 3 = 13`).
 
 ## 🔒 Security Note
 
@@ -67,11 +74,12 @@ Once running, your default browser will open at `http://localhost:8501`. Enter a
 ## Project Structure
 
 ```text
-cd 03-langchain_basics/
-├── streamlit-langchain-llm-chat.py         # Main Streamlit application
-├── requirements.txt                        # Python dependencies
-├── .gitignore                              # Git ignore file
-├── .env.example                            # Sample .env file
-├── README.md                               # Project documentation
+langchain-agents-with-messages/
+├── app.py              # Main Streamlit application
+├── requirements.txt    # Python dependencies
+├── .gitignore          # Git ignore file
+├── .env.example        # Sample .env file
+├── README.md           # Project documentation
 └── images/
-    └── output.png                          # App preview screenshot  
+    └── output.png      # App preview screenshot
+```
