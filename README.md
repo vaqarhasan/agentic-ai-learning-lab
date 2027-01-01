@@ -17,7 +17,7 @@ Each module contains runnable Jupyter notebooks, code experiments, and screensho
 | [50 - LangChain Messages Agent](./050-langchain-messages-agent/) | AAA | ✅ Done | BBB |
 | [60 - LangChain Tools & Agent](./060-langchain-tool-agent-demo/) | AAA | ✅ Done | BBB |
 | [70 - LangChain Agent Memory Demo](./070-langchain-memory-agent/) | AAA | ✅ Done | BBB |
-| [80 - TBD](./060-langchain-tool-agent-demo/) | AAA | ⏳ Planned | BBB |
+| [80 - LangChain Dynamic Calls Demo](./080-langchain-dynamic_calls/) | AAA | ✅ Done | BBB |
 | [90 - TBD](./060-langchain-tool-agent-demo/) | AAA | ⏳ Planned | BBB |
 | [100 - TBD](./060-langchain-tool-agent-demo/) | AAA | ⏳ Planned | BBB |
 ---
