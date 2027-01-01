@@ -69,7 +69,14 @@ A simple, lightweight Streamlit web application powered by LangChain's `create_a
 
 ## Usage
 
-Once running, your default browser will open at `http://localhost:8501`. 
+Once running, your default browser will open at `http://localhost:8501`.
+
+1. **(Optional) Check "Include seed few-shot messages"** to prepend the seed `HumanMessage` and `AIMessage` pair to the request.
+2. **Enter a prompt** in the "You:" text box and click **Send**.
+   - Try math: `a=10,b=5`
+   - Try greetings/thanks: `My Name is Vaqar`
+   - Try unsupported queries: `What is the weather in Toronto?` (should trigger the fallback response)
+3. **Expand "Debug: full message trace"** to inspect the full `result["messages"]` list returned by the agent, including tool calls and outputs.
 
 
 ## 🔒 Security Note
