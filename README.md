@@ -14,6 +14,7 @@ Each module contains runnable Jupyter notebooks, code experiments, and screensho
 | [20 - Using Streamlit](./020-using_streamlit/) | AAA | ✅ Done | BBB |
 | [30 - Using LangChain LLM Chat](./030-streamlit-langchain-llm-chat/) | AAA | ✅ Done | BBB |
 | [40 - XBrand AI Assistant](./040-xbrand-ai-assistant/) | AAA | ✅ Done | BBB |
-| [50 - LangChain Messages Agent](./050-langchain-messages-agent/) | AAA | ⏳ Planned | BBB |
+| [50 - LangChain Messages Agent](./050-langchain-messages-agent/) | AAA | ✅ Done | BBB |
+| [60 - LangChain Tools & Agent](./050-langchain-messages-agent/) | AAA | ⏳ Planned | BBB |
 
 ---
