@@ -64,7 +64,7 @@ A simple, lightweight Streamlit web application powered by LangChain's `create_a
 
 5. **Run the Streamlit application:**
    ```bash
-   streamlit run streamlit-langchain-llm-chat.py
+   streamlit run app.py
    ```
 
 ## Usage

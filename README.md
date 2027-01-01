@@ -16,9 +16,8 @@ Each module contains runnable Jupyter notebooks, code experiments, and screensho
 | [40 - XBrand AI Assistant](./040-xbrand-ai-assistant/) | AAA | ✅ Done | BBB |
 | [50 - LangChain Messages Agent](./050-langchain-messages-agent/) | AAA | ✅ Done | BBB |
 | [60 - LangChain Tools & Agent](./060-langchain-tool-agent-demo/) | AAA | ✅ Done | BBB |
-| [70 - TBD](./060-langchain-tool-agent-demo/) | AAA | ⏳ Planned | BBB |
+| [70 - LangChain Agent Memory Demo](./070-langchain-memory-agent/) | AAA | ✅ Done | BBB |
 | [80 - TBD](./060-langchain-tool-agent-demo/) | AAA | ⏳ Planned | BBB |
 | [90 - TBD](./060-langchain-tool-agent-demo/) | AAA | ⏳ Planned | BBB |
 | [100 - TBD](./060-langchain-tool-agent-demo/) | AAA | ⏳ Planned | BBB |
-
 ---
