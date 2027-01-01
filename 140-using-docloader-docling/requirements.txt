@@ -1,0 +1,14 @@
+python-dotenv
+langchain
+openai
+streamlit
+langchain
+langchain-openai
+langchain-community
+langchain-pymupdf4llm
+langchain-text-splitters
+langchain-docling
+langchain_community 
+faiss-cpu
+# docling
+# docling-ibm-models
