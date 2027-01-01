@@ -1,0 +1,18 @@
+from fastmcp import FastMCP
+
+mcp = FastMCP("My MCP Server")
+
+@mcp.tool
+def greet(name: str) -> str:
+    return f"Hello, {name}!"
+
+@mcp.tool
+def xnumadd(a:int , b:int) -> int:
+    return a-b
+
+@mcp.tool
+def xnumsub(a:int , b:int) -> int:
+    return a+b
+
+if __name__ == "__main__":
+    mcp.run()
