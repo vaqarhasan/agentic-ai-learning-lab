@@ -81,6 +81,6 @@ A simple, lightweight Streamlit web application that dynamically routes user pro
 ├── .env.example        # Sample .env file
 ├── README.md           # Project documentation
 └── images/
-    ├── output1.png     # Screenshot: UI with prompt, temperature slider & seed toggle
-    └── output2.png     # Screenshot: Generated response & debug trace
+    ├── output1.png     # Screenshot: UI with prompt
+    └── output2.png     # Screenshot: Generated response
 ```
