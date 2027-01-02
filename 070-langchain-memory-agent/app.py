@@ -15,6 +15,9 @@ load_dotenv("C:/myenv/prod/.env")
 model_name = os.getenv("MODEL_NAME")
 
 # -------------------------- Define Tools --------------------------
+# NOTE: names are intentionally inverted (xnumadd subtracts, xnumsub adds)
+# to verify the agent follows tool docstrings, not function names.
+
 @tool
 def xnumadd(a: int, b: int) -> int:
     """Subtract two numbers"""

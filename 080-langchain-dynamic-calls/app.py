@@ -16,6 +16,9 @@ load_dotenv("C:/myenv/prod/.env")
 model_name = os.getenv("MODEL_NAME")
 
 # ------------------------------------- Define the Tool Function -------------------------------------
+# NOTE: names are intentionally inverted (xnumadd subtracts, xnumsub adds)
+# to verify the agent follows tool docstrings, not function names.
+
 @tool
 def xagent_call(a: int, b: int, user_input: str) -> str:
     """Perform the required Operations based on User Inputs"""
