@@ -20,6 +20,7 @@ Each module contains runnable Jupyter notebooks, code experiments, and screensho
 | [80 - LangChain Dynamic Calls Demo](./080-langchain-dynamic_calls/) | AAA | ✅ Done | BBB |
 | [90 - LangChain Dynamic Prompts](./090-langchain-dynamic-prompts/) | AAA | ✅ Done | BBB |
 | [100 - LangChain Dynamic Models](./100-langchain-dynamic-models/) | AAA | ✅ Done | BBB |
+| [105 - AI Image & Text Generator Router](./105-ai-image-generator-router/) | AAA | ✅ Done | BBB |
 | [110 - OpenAI Embeddings](./110-openai-embeddings/) | AAA | ⏳ Planned | BBB |
 | [120 - Using Cosine Similarlity Search](./120-using-cosine-similarlity-search/) | AAA | ⏳ Planned | BBB |
 | [130 - Using JSON and FAISS](./130-using-json-and-faiss/) | AAA | ⏳ Planned | BBB |
