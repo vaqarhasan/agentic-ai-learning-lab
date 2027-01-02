@@ -7,13 +7,13 @@ from langchain.agents import create_agent
 # -----------------------------
 # Load Environment Variables
 # -----------------------------
-load_dotenv()
+load_dotenv("C:/myenv/prod/.env")
 
 # -----------------------------
 # Streamlit UI
 # -----------------------------
 st.set_page_config(page_title="Dynamic Model Routing Agent")
-st.title("Dynamic Model Routing Agent")
+st.title("Dynamic Model Routing Agent - Vaqar")
 
 user_prompt = st.text_area("Enter your Prompt")
 
@@ -28,6 +28,11 @@ temperature = st.slider(
 )
 
 st.caption(f"Selected Temperature: {temperature:.1f}")
+
+# -----------------------------
+# Optional seed few-shot messages
+# -----------------------------
+include_seed = st.checkbox("Include seed few-shot messages", value=False)
 
 # -----------------------------
 # Dynamic Model Selection
@@ -84,21 +89,49 @@ if st.button("Generate Response"):
                 "Understand the intent of the {user_prompt} and select the model proper {selected_model}  to overwrite the model based on the intent of question"
             )
 
-            # Invoke Agent
-            result = agent.invoke({
-                "messages": [
+            # Build message list (optionally prepend seed few-shot messages)
+            messages = []
+
+            if include_seed:
+                messages.extend([
                     {
                         "role": "user",
-                        "content": user_prompt,
-                    }
-                ]
+                        "content": "Explain what a Python list is in simple terms.",
+                    },
+                    {
+                        "role": "assistant",
+                        "content": "A Python list is an ordered collection of items. "
+                                   "You can think of it like a shopping list where you can "
+                                   "add, remove, or change items, and the order matters.",
+                    },
+                    {
+                        "role": "user",
+                        "content": "How do I reverse a list in Python?",
+                    },
+                    {
+                        "role": "assistant",
+                        "content": "You can reverse a list in place with `my_list.reverse()`, "
+                                   "or create a reversed copy with `my_list[::-1]`.",
+                    },
+                ])
+
+            messages.append({
+                "role": "user",
+                "content": user_prompt,
             })
+
+            # Invoke Agent
+            result = agent.invoke({"messages": messages})
 
             # Display Response
             final_response = result["messages"][-1].content
 
             st.write("## Agent Response")
             st.write(final_response)
+
+            # Debug: full message trace
+            with st.expander("Debug: full message trace"):
+                st.write(result["messages"])
 
         except Exception as e:
             st.error(f"Error: {str(e)}")
