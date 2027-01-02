@@ -92,6 +92,6 @@ A simple, lightweight Streamlit web application powered by LangChain that **dyna
 ├── .env.example        # Sample .env file
 ├── README.md           # Project documentation
 └── images/
-    ├── output1.png     # Screenshot: UI with prompt, temperature slider & seed toggle
-    └── output2.png     # Screenshot: Generated response & debug trace
+    ├── output1.png     # Screenshot: UI with prompt and generated response
+    └── output2.png     # Screenshot: UI with prompt and generated response
 ```
